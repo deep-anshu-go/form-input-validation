@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h1>Registration Form</h1>
+
+        <form action="#" method="">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required><br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" minlength="6" required><br><br>
+
+            <label for="age">Age:</label>
+            <input type="number" id="age" name="age" min="1" max="100"><br><br>
+
+            <input type="submit" value="Register">
+        </form>
+    </body>
+</html>
+
+<!-- required -> Makes a field mandatory -->
+<!-- minlength / maxlength -> Sets allowed input length -->
+<!-- min / max -> Restricts number range  -->
+<!-- type="email" -> Checks if input looks like an email -->
+<!-- type="password" -> Hides characters  -->
+<!-- for in <label> -> Links label to input (accessibility)  -->
